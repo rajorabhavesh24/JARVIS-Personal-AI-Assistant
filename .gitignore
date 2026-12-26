@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# JARVIS local-only files
+.venv-315/
+.venv-new/
+logs/
+.env.*
+!.env.example
+/main_backup.py
+/o
+/s
+/jarvis_cinematic_activation.wav
+/voice/temp_recording.wav
